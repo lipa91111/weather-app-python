@@ -2,3 +2,5 @@ requests>=2.32.0
 gpiozero>=2.0.1
 adafruit-blinka>=8.0.0
 adafruit-circuitpython-vl53l0x>=3.6.0
+mpu6050-raspberrypi
+smbus>=1.1.post2
