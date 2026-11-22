@@ -9,3 +9,7 @@
 !Czujnik VL53L0/**
 !MPU-6050/
 !MPU-6050/**
+**/__pycache__/
+*.py[cod]
+!Kamera/
+!Kamera/**
