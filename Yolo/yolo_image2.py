@@ -1,18 +1,25 @@
-from ultralytics import YOLO
-   
-model = YOLO("yolo11n.pt")
-     
-results = model("bicycle1.jpg")
-     
-result = results[0]
+from ultralytics import YOLO 
     
-for box in result.boxes:
+model = YOLO("yolo11n.pt") 
+      
+results = model("motorcycle.jpg") 
+      
+result = results[0] 
      
-     class_id = int(box.cls[0])
-     confidence = float(box.conf[0])
+for box in result.boxes: 
+
+
+ 
+
+ 
+
+      
+     class_id = int(box.cls[0]) 
+     confidence = float(box.conf[0]) 
+     
+     class_name = model.names[class_id] 
     
-     class_name = model.names[class_id]
-     print(
-           f"Obiekt: {class_name}, "
-           f"confidence: {confidence:.2f}"
-     )
+     print( 
+           f"Obiekt: {class_name}, " 
+           f"confidence: {confidence:.2f}" 
+     ) 
