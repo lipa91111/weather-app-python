@@ -13,3 +13,5 @@
 *.py[cod]
 !Kamera/
 !Kamera/**
+!Yolo/
+!Yolo/**   
